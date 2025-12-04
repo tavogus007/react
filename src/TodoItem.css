@@ -21,13 +21,16 @@
     user-select: none;
 }
 .Icon-check{
-    color: #4CAF50;
+    color: #000000;
+    font-weight: bold;
 }
 .Icon-check-active{
     font-weight: bold;
+    color: #28b2e9;
 }  
 .Icon-delete{
     color: #f44336;
+    font-weight: bold;
 }
 .Icon-delete:hover{
     color: #d32f2f;
