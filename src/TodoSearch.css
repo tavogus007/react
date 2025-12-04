@@ -1,0 +1,16 @@
+.TodoSearch{
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1.2rem;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+}
+.TodoSearch:placeholder{
+    color: #999;
+    font-family: 'Montserrat';
+    font-weight: 400;
+}
+.TodoSearch:focus{
+    border-color: #4CAF50;
+    outline: none;
+}
